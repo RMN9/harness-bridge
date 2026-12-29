@@ -1,0 +1,17 @@
+# Runtime / local state
+bridge/.token
+bridge/.pid
+bridge/.start.lock
+bridge/bridge.log
+bridge/*.log
+
+# Dependencies
+node_modules/
+
+# Local env / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
